@@ -3,12 +3,57 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./CSS/style.css" />
     <title>Moto Project</title>
-    <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon" />
   </head>
   <body>
-    <h1 class="text-3xl font-bold">Hello world</h1>
+    <!-- header -->
+    <header>
+      <!-- Top Bar -->
+      <div class="top_bar px-8 py-2 bg-amber-50">
+        <!-- left bar -->
+        <div class="top_bar_left flex items-center gap-6">
+          <div class="free_delivary flex items-center gap-2">
+            <div class="icon">
+              <i class="fa-regular fa-truck text-red-400"></i>
+            </div>
+            <span class="text-xs font-normal text-gray-500"
+              >Free Shipping on Orders Over £50</span
+            >
+          </div>
+
+          <!-- Divider -->
+          <div class="h-4 w-px bg-gray-300"></div>
+
+          <div class="genuine_parts flex items-center gap-2">
+            <div class="icon">
+              <i class="fa-solid fa-shield text-red-400"></i>
+            </div>
+            <span class="text-xs font-normal text-gray-500"
+              >100% Genuine Parts</span
+            >
+          </div>
+
+          <!-- Divider -->
+          <div class="h-4 w-px bg-gray-300"></div>
+
+          <div class="easy_return flex items-center gap-2">
+            <div class="icon">
+              <i class="fa-solid fa-arrows-rotate text-red-400"></i>
+            </div>
+            <span class="text-xs font-normal text-gray-500">Easy Returns</span>
+          </div>
+        </div>
+
+        <div class="top_bar_right"></div>
+      </div>
+    </header>
   </body>
 </html>
