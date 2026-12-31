@@ -1,1 +1,17 @@
 @import "tailwindcss";
+/* Global colour palette */
+:root {
+    --charcoal: #263238;
+    --gold: #D6A536;
+    --steel-grey: #90A4AE;
+    --light-steel: #ECEFF1;
+    --white: #FFFFFF;
+}
+
+/* Global body styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--light-steel);
+    color: var(--charcoal);
+}
